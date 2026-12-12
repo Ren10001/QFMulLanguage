@@ -66,3 +66,25 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Application private state and large generated resources
+**/.signing/
+**/.env
+**/.env.*
+**/password.txt
+**/*.p12
+**/*.keystore
+**/*.jks
+**/__pycache__/
+**/runtime/
+**/outputs/
+**/voicebank/raw/
+**/voicebank/refs/
+**/voicebank/voices.json
+**/assets/model*.zip
+**/assets/qingfeng-audio.bin
+**/assets/audio/
+**/assets/pcm/
+**/assets/song-media/
+**/assets/android-original/
+**/assets/android-video/

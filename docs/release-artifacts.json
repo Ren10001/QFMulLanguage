@@ -1,0 +1,163 @@
+[
+  {
+    "app": "android-app",
+    "file": "release/yuwen-daily-1.0.0.apk",
+    "bytes": 37402,
+    "sha256": "bf66518b9fe5a82388787774e1f09fc311274106923017ed4694025f10555f04",
+    "included": false
+  },
+  {
+    "app": "android-app",
+    "file": "release/yuwen-daily-1.1.0.apk",
+    "bytes": 74266,
+    "sha256": "f86d9d0292a3e95f72bed10267d5edd5d451a5baa83664f5083e3607ded98c10",
+    "included": false
+  },
+  {
+    "app": "android-app",
+    "file": "release/yuwen-daily-1.2.0.apk",
+    "bytes": 135708,
+    "sha256": "3dfc992658eab9151aa2b281539cf1395ff7c8cb85144a684d3d9fc635ffb2f2",
+    "included": true
+  },
+  {
+    "app": "english-app",
+    "file": "release/qingfeng-english-check-1.0.0.apk",
+    "bytes": 223643564,
+    "sha256": "bc427cc233409d9bfd72a2c12abde1bca01856eaeb5930d9a2cc5af2eb15f1b9",
+    "included": false
+  },
+  {
+    "app": "english-app",
+    "file": "release/v1.1.0/qingfeng-english-check-1.1.0.apk",
+    "bytes": 229444272,
+    "sha256": "0e247d765ad836939ba88f2af147cc04025b0bfe69d1d26e732f6a410b6052ee",
+    "included": false
+  },
+  {
+    "app": "english-app",
+    "file": "release/v1.1.1/qingfeng-english-check-1.1.1.apk",
+    "bytes": 297497608,
+    "sha256": "f10ddb67b545aae1aa7e8c31cc0251c7cc452939c48589625dc9fd2832304d6f",
+    "included": false
+  },
+  {
+    "app": "english-app",
+    "file": "release/v1.1.2/qingfeng-audio-probe-1.1.2.apk",
+    "bytes": 283176,
+    "sha256": "31213f04bca2e5c33eed3f618ef0ac093538f8e666e0d09243e52e368e4cf1b4",
+    "included": true
+  },
+  {
+    "app": "english-app",
+    "file": "release/v1.1.2/qingfeng-english-check-1.1.2.apk",
+    "bytes": 296772719,
+    "sha256": "7214f5f345552bf0b4d093981731cf621de5da3de47e4938c6b584bafbe0ecf2",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/yuechuang-1.0.0.apk",
+    "bytes": 37595,
+    "sha256": "88d8a573d35faca0744e7f89e49c6dc5c5919cb4633f663a377dc65449e38ee3",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.23.apk",
+    "bytes": 118012768,
+    "sha256": "33c70c4ed6977b776012414966baa2234d6b3bcf8ec4a6adf8697f084bdc3769",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.24.apk",
+    "bytes": 118012766,
+    "sha256": "e670b35d2b01dd530559001ceeaba2f9d1c4fcf42ab74221fc7a5b52188afe80",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.25.apk",
+    "bytes": 118000478,
+    "sha256": "d6d7920aa7ff21d84edcf6d3c6b92527071d1a5817ccfd04cf026276e26c8aa2",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.26.apk",
+    "bytes": 118004640,
+    "sha256": "5550a3a6c9b4abe8bc29e82095968c6e09df0af827802ce721719282eaedd746",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.27.apk",
+    "bytes": 118049696,
+    "sha256": "c1900f1d0d24bac885b69f7087494a00d3f85cfe7188c4bd3e34cf9f1be52b88",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.28.apk",
+    "bytes": 118049693,
+    "sha256": "274e438329712c2e3b9448ea66f8c11fb0f3279a56af0f0db16260d4f84e39da",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.29.apk",
+    "bytes": 118279072,
+    "sha256": "c991752d1c5ee592d946346a7b141d59f89220013348eea4dbd7099a42ec512c",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.30.apk",
+    "bytes": 118283167,
+    "sha256": "c8db4d62d8b2d3c0ebee41c6b5774efb096855b5ed6b165964595df666255698",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.31.apk",
+    "bytes": 118283236,
+    "sha256": "40963ea6bd52747c0afcfc730f700653253ca268ed6f401bd4605e136643751b",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.32.apk",
+    "bytes": 123624239,
+    "sha256": "ee628108c5cd3ec48e9d58b6c51eb5ae42eaeb79608a2bf71e784d903cdd44cb",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.33.apk",
+    "bytes": 159453904,
+    "sha256": "044ece506a55b9a21019e2245b9d5bfa43cf9846730e5f083c024a5aebe32a57",
+    "included": false
+  },
+  {
+    "app": "cantonese-app",
+    "file": "release/吉吉国王学粤语-1.0.34.apk",
+    "bytes": 159548434,
+    "sha256": "5df515a8ca3913a2c1c7a4e8244fe78ef9657f3e7cf55e4fc31068997d2f7a5d",
+    "included": false
+  },
+  {
+    "app": "recitation-app",
+    "file": "release/chongqing-recite-check-1.0.0.apk",
+    "bytes": 193135721,
+    "sha256": "bc07ceaf35050bbb83e0974e94887d57ec442f0f528b198aaf7fea49542f2f0a",
+    "included": false
+  },
+  {
+    "app": "musicLib",
+    "file": "release/粤语配音工作台-Android-1.0.0.apk",
+    "bytes": 394295,
+    "sha256": "26c0db546b95bc6298a46d43f7558d1b2e2c8e1d66a1faa342bc62b9010e4df2",
+    "included": true
+  }
+]

@@ -1,0 +1,29 @@
+<section id="diagnostic" role="tabpanel" aria-labelledby="tab-diagnostic" hidden>
+  <div class="diag-subnav"><button id="diag-mode-lessons" aria-pressed="true">逐课自测</button><button id="diag-mode-recitation" aria-pressed="false">背诵清单</button></div>
+  <div id="diag-home">
+    <h2 class="page-title">学到哪里，测到哪里。</h2>
+    <p class="intro-box">五册目录已校正。每篇独立列题，先把课文标记为“在学 / 已学”，再检测；每篇至少2道起步题，简答需要本篇依据并按要点自评。</p>
+    <p id="diag-migration-note" class="diag-scope-note" hidden>旧版164道单元抽样题的作答记录已保留为历史记录。新增课文请逐篇确认学习状态，不把旧通用题当作该篇已经掌握。</p>
+    <div class="diag-filters"><label for="diag-grade">年级参考<select id="diag-grade"><option>高一</option><option selected>高二</option><option>高三</option></select></label><label for="diag-book">选择册次<select id="diag-book"></select></label></div>
+    <p id="diag-path" class="small"></p>
+    <div class="diag-stats" aria-label="本册已学范围统计"><div><strong id="diag-studied">0</strong><span>在学 / 已学课文</span></div><div><strong id="diag-untested">0</strong><span>尚未检测的题</span></div><div><strong id="diag-gaps">0</strong><span>待补练的题</span></div></div>
+    <p class="notice">上方统计仅计算本册已标记的课文；未学、未测不会直接判为缺漏。每天完成一篇即可，可替代当天专项。</p>
+    <div class="diag-toolbar"><button class="primary" id="diag-sample">本册已学抽测6题</button><button class="secondary" id="diag-retest">跨册补练 / 复测</button><button class="secondary" id="diag-report-button">查看缺漏报告</button></div>
+    <button class="diag-resume" id="diag-resume" hidden></button>
+    <p id="diag-status" class="save-state" role="status" aria-live="polite"></p>
+    <label class="field-label" for="diag-search" style="margin-top:24px">找课文 / 作者（跨册搜索）</label><input id="diag-search" class="diag-search" type="search" placeholder="如：苏武传、李白、临安春雨初霁">
+    <div class="section-top"><h2>逐篇选择学习范围</h2><span id="diag-bank-count"></span></div>
+    <div id="diag-units"></div>
+    <details class="details"><summary>年级、排课顺序与资料说明</summary><p id="diag-source-note"></p><p>参考路径：高一必修上、下；高二选择性必修上、中、下；高三回顾五册并做专题复习。学校可提前、延后或交叉安排，册次与课文请对照自己的书。</p><p>资料核对日期：2026年10月28日。题目为原创抽样诊断，不复刻教材习题；“通过”仅说明当前题目表现。没有语义自动判卷，简答题需按明确要点自评。</p><div id="diag-sources"></div></details>
+  </div>
+  <div id="diag-run" hidden><button class="diag-back" id="diag-leave">← 返回教材（已答题保留）</button><div id="diag-question"></div><p id="diag-save-status" class="save-state" role="status" aria-live="polite"></p></div>
+  <div id="diag-report" hidden><button class="diag-back" id="diag-report-back">← 返回教材自测</button><h2 class="page-title">把缺漏，变成下一步。</h2><p class="intro-box">这是已学范围内的抽样答题证据。未测内容单独列出；简答得分包含你的自评，不等同于老师评分。</p><div id="diag-report-summary"></div><div id="diag-report-list"></div></div>
+  <div id="diag-recite" hidden>
+    <h2 class="page-title">背诵篇目，一篇篇核对。</h2><p class="intro-box">已录入这次提供的60条，重复合并为58篇。按正确册次查看，也能记录老师确认的背诵起止。</p>
+    <div class="diag-filters"><label>查看清单<select id="recite-filter"><option value="provided">你提供的58篇</option><option value="required">当前勾选要求</option><option value="priority">你标注的优先篇目</option><option value="reference">课标72项参考（2020版）</option><option value="all">全部与自定义</option></select></label><label>标题 / 作者搜索<input id="recite-search" class="diag-search" type="search" placeholder="如：师说、苏轼"></label></div>
+    <label class="field-label" for="recite-book">按正确册次筛选</label><select id="recite-book" class="diag-unit-status"><option value="all">全部册次与补充</option><option value="b1">必修上册</option><option value="b2">必修下册</option><option value="b3">选择性必修上册</option><option value="b4">选择性必修中册</option><option value="b5">选择性必修下册</option><option value="outside">课标 / 学校补充</option></select>
+    <p id="recite-count" class="diag-scope-note"></p><p class="notice">进度由你自行标记。范围有差异的篇目已单独提示。</p><details class="details"><summary>清单来源、去重与范围说明</summary><p id="recite-notice"></p><p>名单来自本次提供的内容，尚未核验校方原始文件。这里不把“只考这些”“高频必考”等说法写成官方结论。原编号、原范围与课标参考分别保留，老师确认后的要求可自行记录。</p></details>
+    <div id="recite-list"></div>
+    <details class="details"><summary>添加老师另行布置的篇目</summary><label for="recite-custom-title" class="field-label">题目名称</label><input id="recite-custom-title" class="diag-search" maxlength="100"><label for="recite-custom-author" class="field-label">作者 / 出处</label><input id="recite-custom-author" class="diag-search" maxlength="100"><label for="recite-custom-range" class="field-label">背诵起止范围</label><textarea id="recite-custom-range" class="diag-answer" maxlength="1000"></textarea><button id="recite-add" class="primary">添加到当前要求</button><p id="recite-save-status" role="status" class="save-state"></p></details>
+  </div>
+</section>

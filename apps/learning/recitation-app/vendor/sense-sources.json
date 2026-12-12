@@ -1,0 +1,32 @@
+[
+  {
+    "file": "sherpa-onnx-static-link-onnxruntime-1.12.17.aar",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.17/sherpa-onnx-static-link-onnxruntime-1.12.17.aar",
+    "bytes": 31783856,
+    "sha256": "3021ce7f91c44277719af81325d2488cb10d88feb29d99ba0aef2df15a780edd"
+  },
+  {
+    "file": "sensevoice-int8.tar.bz2",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+    "bytes": 163002883,
+    "sha256": "7d1efa2138a65b0b488df37f8b89e3d91a60676e416f515b952358d83dfd347e"
+  },
+  {
+    "file": "kotlin-stdlib-1.9.25.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/1.9.25/kotlin-stdlib-1.9.25.jar",
+    "bytes": 1718956,
+    "sha256": "f9cdcdbff1f5de85380ae526977e683726c2aa42db1ed6e6e50ae89e496e95fd"
+  },
+  {
+    "file": "SHERPA-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/k2-fsa/sherpa-onnx/v1.12.17/LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "file": "SENSEVOICE-LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/FunAudioLLM/SenseVoice/main/LICENSE",
+    "bytes": 1062,
+    "sha256": "4bc3bffe14ebe38cc67309991e04f92866835eac1c5e2e1abd37163f67c6de5f"
+  }
+]

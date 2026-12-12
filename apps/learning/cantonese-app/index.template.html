@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Source for the Android and desktop editions. -->
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f8f3">
+  <title>吉吉国王学粤语 · 每天开口讲粤语</title>
+  <link rel="stylesheet" href="style.css">
+  <script>window.YueMicrosoftClips = [];</script>
+  <script defer src="vendor/to-jyutping.js"></script>
+  <script defer src="vendor/opencc-js.js"></script>
+  <script defer src="reading-bank.js"></script>
+  <script defer src="speech-audio.js"></script>
+  <script defer src="courses.js"></script>
+  <script defer src="jyutping.js"></script>
+  <script defer src="pronunciation.js"></script>
+  <script defer src="language.js"></script>
+  <script defer src="lost-song.js"></script>
+  <script defer src="song-qianqian.js"></script>
+  <script defer src="video-songs.js"></script>
+  <script defer src="microsoft-audio.js"></script>
+  <script defer src="microsoft-speech.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.5 5H16a3.5 3.5 0 0 1 0 7H8a3.5 3.5 0 0 0 0 7h7.5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5v15M12 5C9 3 6 3 3 4v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 15v-3m5 3V8m5 7V5"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="m8 12-2.1-3a1.5 1.5 0 0 1 2.4-1.8l2 2.5-2.5-5a1.5 1.5 0 0 1 2.7-1.3l2.6 5.1-1-5.1a1.5 1.5 0 0 1 2.9-.6l1.3 6.5.6-2.2a1.5 1.5 0 0 1 2.9.8l-1 4.4c-.1 1.5.4 4.9-1.9 7.1-2.1 2-5.5 2.2-7.9.5-1.7-1.2-2.7-3-4.4-4.5a1.7 1.7 0 0 1 2-2.7l2.1 1.4"/><path d="M3 4v3M2 5h3"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17V5l11-2v12M9 17a3.5 2.5 0 1 1-3.5-2.5C7.4 14.5 9 15.6 9 17Zm11-2a3.5 2.5 0 1 1-3.5-2.5c1.9 0 3.5 1.1 3.5 2.5ZM9 8l11-2"/></symbol>
+  <symbol id="i-translate" viewBox="0 0 24 24"><path d="M3 6h12M9 3v3m4 0c-1 5-5 9-10 11m3-8c1.5 2.5 3.5 4.5 6 6m1 6 4-10 4 10m-6.5-3h5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.6c0 4.4-8.8 9.7-8.8 9.7S3.2 13 3.2 8.6a4.6 4.6 0 0 1 8.8-2 4.6 4.6 0 0 1 8.8 2Z"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Zm12 1h2a2.5 2.5 0 0 1 0 5h-2M2 21h18M8 3v3m4-3v3"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l2 13H3L5 8Zm4 2V6a3 3 0 1 1 6 0v4"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3ZM9 3v15m6-12v15"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="4"/><path d="M5 11h14m-7-8v8M8 18l-2 3m10-3 2 3m-9-6h.01m6 0h.01"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11a8 8 0 0 1-8 8H4l2-4a8 8 0 1 1 15-4Z"/><path d="M9 11h.01m4 0h.01m4 0h.01"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 3h8v8a4 4 0 0 1-8 0ZM8 5H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 3v5m-4 1h8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7Z"/></symbol>
+  <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 2c2 5-1 7 2 9 1-1 2-2 2-4a9 9 0 0 1 4 7 8 8 0 0 1-16 0c0-3 2-5 4-7 0 3 1 4 2 4 2-3 1-5 2-9Z"/><path d="M12 15c2 2 3 4 0 6-3-1-2-4 0-6Z"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9Zm13 0a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.3.9-4.5 4.4 1 6.3-5.6-3-5.6 3 1-6.3-4.5-4.4 6.3-.9Z"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+  <symbol id="i-yuzu" viewBox="0 0 246 190">
+    <ellipse cx="128" cy="168" rx="81" ry="12" fill="#133c32" opacity=".14"/>
+    <path d="M74 53 65 25l29 14M165 42l29-12-10 27" fill="#f7934e" stroke="#243930" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M125 38c-1-21 12-28 29-25-2 17-12 24-29 25Z" fill="#49b984" stroke="#243930" stroke-width="4"/>
+    <path d="M122 42c-7-17-17-18-24-18" fill="none" stroke="#243930" stroke-width="4" stroke-linecap="round"/>
+    <path d="M73 129c-15 11-26 9-27-1-1-8 8-14 18-17m124-1c21-5 29-19 34-14 6 7-9 30-28 36" fill="#ffaf57" stroke="#243930" stroke-width="4" stroke-linecap="round"/>
+    <path d="M84 150c-5 9-4 18 6 18 8 0 15-5 19-11m54-5c5 9 4 17-5 17-8 0-15-5-18-11" fill="#ffaf57" stroke="#243930" stroke-width="4" stroke-linecap="round"/>
+    <path d="M56 107c0-40 25-70 69-70 43 0 71 28 71 70 0 38-26 52-69 52-42 0-71-16-71-52Z" fill="#ffb454" stroke="#243930" stroke-width="4"/>
+    <path d="M78 73c9-16 22-20 37-21" fill="none" stroke="#ffd691" stroke-width="6" stroke-linecap="round"/>
+    <path d="M80 122c0-19 22-30 47-29 24-1 47 10 47 29s-22 28-47 28-47-9-47-28Z" fill="#fff0c8"/>
+    <ellipse cx="101" cy="96" rx="5" ry="8" fill="#243930"/><ellipse cx="151" cy="96" rx="5" ry="8" fill="#243930"/>
+    <ellipse cx="86" cy="111" rx="8" ry="4.5" fill="#f58070"/><ellipse cx="167" cy="111" rx="8" ry="4.5" fill="#f58070"/>
+    <path d="M119 111c4 1 10 1 14 0-1 9-12 9-14 0Z" fill="#243930"/>
+    <path d="M218 45v20m-10-10h20M37 76v12m-6-6h12" stroke="#fff9df" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="209" cy="82" r="3" fill="#fff9df"/><circle cx="45" cy="55" r="3" fill="#fff9df"/>
+  </symbol>
+</svg>
+<div id="app"></div>
+<div id="overlay" hidden></div>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
